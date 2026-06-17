@@ -26,7 +26,7 @@ will not be merged:
 Requires Python 3.10+.
 
 ```bash
-git clone https://github.com/okash/onix.git
+git clone https://github.com/Okasha-001/onix.git
 cd onix
 python -m venv venv
 venv\Scripts\activate            # Windows  (source venv/bin/activate elsewhere)

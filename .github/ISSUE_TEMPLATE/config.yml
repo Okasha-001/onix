@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
   - name: Report a security vulnerability
-    url: https://github.com/okash/onix/security/advisories/new
+    url: https://github.com/Okasha-001/onix/security/advisories/new
     about: Please report security issues privately — never as a public issue.
   - name: Questions & discussion
-    url: https://github.com/okash/onix/discussions
+    url: https://github.com/Okasha-001/onix/discussions
     about: Ask questions, share ideas, and discuss usage.

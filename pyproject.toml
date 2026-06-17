@@ -111,9 +111,9 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/okash/onix"
-Repository = "https://github.com/okash/onix"
-Issues = "https://github.com/okash/onix/issues"
+Homepage = "https://github.com/Okasha-001/onix"
+Repository = "https://github.com/Okasha-001/onix"
+Issues = "https://github.com/Okasha-001/onix/issues"
 
 # Desktop launcher: `onix` starts the PyQt6 app (same as `python main.py`).
 [project.gui-scripts]

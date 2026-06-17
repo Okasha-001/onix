@@ -7,7 +7,7 @@
 A free, keyless, open-source OSINT desktop app focused on *intelligence quality* —
 deep, corroborated, multi-source results — not just data collection.
 
-[![CI](https://github.com/okash/onix/actions/workflows/ci.yml/badge.svg)](https://github.com/okash/onix/actions/workflows/ci.yml)
+[![CI](https://github.com/Okasha-001/onix/actions/workflows/ci.yml/badge.svg)](https://github.com/Okasha-001/onix/actions/workflows/ci.yml)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)](#install--run)
@@ -97,7 +97,7 @@ ONIX is layered, and every layer is wired together (verify with
 Requires **Python 3.10+**.
 
 ```bash
-git clone https://github.com/okash/onix.git
+git clone https://github.com/Okasha-001/onix.git
 cd onix
 python -m venv venv
 venv\Scripts\activate            # Windows  (use: source venv/bin/activate on macOS/Linux)
