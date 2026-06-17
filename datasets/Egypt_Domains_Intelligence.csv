@@ -1,0 +1,46 @@
+domain,org,type,country
+egypt.gov.eg,Egyptian Government Portal,government,EG
+sis.gov.eg,State Information Service,government,EG
+mfa.gov.eg,Ministry of Foreign Affairs,government,EG
+mod.gov.eg,Ministry of Defense,government,EG
+moi.gov.eg,Ministry of Interior,government,EG
+cbe.org.eg,Central Bank of Egypt,financial,EG
+nbe.com.eg,National Bank of Egypt,financial,EG
+banquemisr.com,Banque Misr,financial,EG
+cib.com.eg,Commercial International Bank,financial,EG
+alexbank.com,Bank of Alexandria,financial,EG
+aaib.com,Arab African International Bank,financial,EG
+cu.edu.eg,Cairo University,education,EG
+aucegypt.edu,American Univ in Cairo,education,EG
+alexu.edu.eg,Alexandria University,education,EG
+aast.edu,Arab Academy for Science,education,EG
+mans.edu.eg,Mansoura University,education,EG
+zu.edu.eg,Zagazig University,education,EG
+asu.edu.eg,Ain Shams University,education,EG
+bue.edu.eg,British University in Egypt,education,EG
+guc.edu.eg,German University in Cairo,education,EG
+feps.edu.eg,Faculty of Economics & Pol Sci,education,EG
+msa.edu.eg,MSA University,education,EG
+te.eg,Telecom Egypt (WE),telecom,EG
+vodafone.com.eg,Vodafone Egypt,telecom,EG
+orange.eg,Orange Egypt,telecom,EG
+etisalat.eg,Etisalat Egypt (e&),telecom,EG
+youm7.com,Youm7 News,media,EG
+masrawy.com,Masrawy,media,EG
+ahram.org.eg,Al-Ahram,media,EG
+almasryalyoum.com,Al-Masry Al-Youm,media,EG
+shorouknews.com,Shorouk News,media,EG
+vezeeta.com,Vezeeta Health,health_tech,EG
+swvl.com,Swvl Transport,transport_tech,EG
+instabug.com,Instabug,tech,EG
+fawry.com,Fawry Payments,fintech,EG
+jumia.com.eg,Jumia Egypt,ecommerce,EG
+noon.com,Noon Egypt,ecommerce,EG
+talabat.com,Talabat,food_delivery,EG
+elmenus.com,Elmenus,food_delivery,EG
+wuzzuf.net,Wuzzuf Jobs,recruitment,EG
+forasna.com,Forasna Jobs,recruitment,EG
+olx.com.eg,OLX Egypt,marketplace,EG
+dubizzle.com.eg,Dubizzle Egypt,marketplace,EG
+aqarmap.com.eg,Aqarmap Real Estate,real_estate,EG
+propertyfinder.eg,PropertyFinder Egypt,real_estate,EG

@@ -1,0 +1,54 @@
+# ONIX — optional open-source OSINT tool integrations.
+# All free / open source. ONIX runs without them (each is optional and degrades
+# gracefully), but installing them unlocks much deeper coverage. Wired via
+# core/integrations/. Install all:  pip install -r requirements_osint.txt
+#
+# NOTE: maigret pins networkx<3, which downgrades networkx to 2.8.x. ONIX is
+# tested and compatible with that version.
+
+# Username / person across thousands of sites
+maigret>=0.6.0
+
+# Phone number -> registered accounts (Instagram / Amazon / Snapchat)
+ignorant>=1.2
+
+# Phone parsing: carrier, region, line type (offline)
+phonenumbers>=8.13
+
+# Email -> registered accounts (already used by core/engine/email_enricher)
+holehe>=1.61
+
+# Keyless social media scraping (Reddit / Mastodon / etc.)
+snscrape>=0.7.0
+
+# Query billions of rows of local open data (datasets at scale)
+duckdb>=1.0
+
+# Instagram public profile intelligence
+instaloader>=4.10
+
+# Video / channel metadata from YouTube + 1000+ sites
+yt-dlp>=2024.0
+
+# Wayback Machine historical snapshots
+waybackpy>=3.0
+
+# Image EXIF + GPS extraction (offline, pure-python)
+exifread>=3.0
+
+# Profile-ID extraction from social URLs (also a maigret dependency)
+socid-extractor>=0.0.28
+
+# Typosquat / look-alike domain discovery (phishing & brand abuse)
+dnstwist>=2025.0
+
+# Headless-browser username sweep for JS-SPA platforms (TikTok / Instagram /
+# Twitch / X ...) that keyless HTTP can't resolve. OPT-IN: set ONIX_BROWSER_SWEEP=1.
+# After installing, download the browser:  python -m playwright install chromium
+playwright>=1.40
+
+# ── Suggested next (not auto-wired yet — see docs/OSINT_TOOLS.md) ──
+# theHarvester        # domain -> emails / subdomains / hosts
+# face-recognition    # local face matching (needs dlib)
+# pyexiftool          # even deeper media metadata (needs exiftool binary)
+# telethon / praw     # Telegram / Reddit (need API credentials)

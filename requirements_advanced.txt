@@ -1,0 +1,47 @@
+# ============================================================================
+# ONIX — Advanced / Optional Requirements (الإضافات التقيلة — اختيارية بالكامل)
+# ----------------------------------------------------------------------------
+#   pip install -r requirements.txt -r requirements_advanced.txt
+#
+# Everything here is OPTIONAL: the tool runs fully without it. Each model in
+# the AI Lab tells you honestly whether it needs one of these. Expect several
+# GB of downloads (PyTorch + model weights).
+# ============================================================================
+
+# --- Deep-learning stack (transformer NER, zero-shot threat, CLIP) ----------
+torch>=2.2.0
+torchvision>=0.17.0
+transformers>=4.40.0
+
+# --- Speech & Arabic NLP -----------------------------------------------------
+openai-whisper>=20231117        # whisper_transcribe (speech → text, local)
+camel-tools>=1.5.2              # camel_arabic_nlp (Arabic morphology/NER)
+
+# --- Face intelligence (face_match / face_profile) --------------------------
+insightface>=0.7.3              # ArcFace embeddings + detection (local ONNX)
+onnxruntime>=1.18.0
+
+# --- Vector search acceleration (semantic engine falls back to numpy) -------
+faiss-cpu>=1.8.0
+
+# --- Graph neural networks (fraud-ring GNN; needs trained checkpoint) -------
+# torch-geometric needs platform wheels; see https://pytorch-geometric.readthedocs.io
+# torch-geometric>=2.5.0
+
+# --- Headless-browser username sweep (opt-in: ONIX_BROWSER_SWEEP=1) ---------
+playwright>=1.44.0              # then run: python -m playwright install chromium
+
+# --- Heavy OSINT integrations (loaded lazily; each works standalone) --------
+maigret>=0.4.4                  # deep username search (500+ sites)
+instaloader>=4.11               # Instagram public-profile metadata
+yt-dlp>=2024.4.9                # video/channel metadata
+dnstwist>=20240116              # domain permutation / typosquat scan
+socid-extractor>=0.0.27         # profile-page metadata extraction
+
+# --- Misc utilities used by optional paths ----------------------------------
+pdfminer.six>=20231228          # PDF text extraction (forensics)
+aiohttp-retry>=2.8.3
+
+# NOTE (honesty): legacy modules referencing deepface / fer / selenium /
+# undetected-chromedriver / neo4j / qdrant are not part of the supported
+# keyless desktop flow — don't install those for ONIX.

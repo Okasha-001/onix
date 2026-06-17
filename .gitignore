@@ -1,0 +1,75 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.ruff_cache/
+
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/*.sqlite
+data/vector_store/
+# user-imported breach hashes — private case data, never published
+data/breach_index/
+# accumulated entity reputation — private case data
+data/reputation/
+# registered reports + verification registry — private case data
+data/reports/
+core/database/*.db
+# generated report artifacts (root output dir) — NOT core/reports/ source code
+/reports/*
+cache/
+
+# generated full-source dump (recreated on demand, not source)
+all_codebase.md
+
+*.log
+*.tmp
+.env
+.env.*
+!.env.example
+
+node_modules/
+data/cache/
+data/geo_cache/
+data/*.log
+data/.key
+exports/
+/reports/
+investigations/
+chapter_charts/
+project_charts/
+.coverage
+
+# ONIX demo output (generated)
+onix_demo_output/
+
+_preview/
+
+# large datasets downloaded on demand (core.cli data download) — not committed
+datasets/Majestic_Million.csv
+datasets/OpenPhish_Feed.txt
+datasets/SMS_Spam_Collection.zip
+datasets/URLhaus_Recent.csv
+
+# runtime / generated case + scratch data
+data/cases/
+data/temp_ela/
+data/forensic_evidence/
+data/pipelines/test.json
+
+# local image-intelligence store (thumbnails + hashes, grown at runtime)
+datasets/images/
+
+# generated deep-dive output packs (written to cwd by the Deep Dive page / CLI)
+deep_dive_*.html
+deep_dive_*.pdf
+onix_deep_dive_*
+
+# throwaway full-source dumps / session note scratch
+onixfullfullcode*.md
+
+# personal Nota notes / session data (runtime, never published)
+data/nota_sessions.json

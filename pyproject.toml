@@ -1,0 +1,126 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "onix-osint"
+version = "2.0.0"
+description = "Free, keyless, open-source OSINT desktop platform focused on corroborated, multi-source intelligence."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "ONIX project and contributors" }]
+keywords = [
+    "osint",
+    "intelligence",
+    "investigation",
+    "reconnaissance",
+    "pyqt6",
+    "desktop",
+    "keyless",
+    "open-source-intelligence",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: X11 Applications :: Qt",
+    "Intended Audience :: Information Technology",
+    "Intended Audience :: Legal Industry",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Security",
+    "Topic :: Internet",
+]
+
+# Core runtime — mirrors requirements.txt (the documented install path).
+# Heavy ML extras (sentence-transformers, faiss) stay here for parity with the
+# current install; each model still degrades gracefully when its weights are
+# not cached locally.
+dependencies = [
+    "PyQt6>=6.6.0",
+    "PyQt6-WebEngine>=6.6.0",
+    "httpx[http2]>=0.27.0",
+    "aiohttp>=3.9.0",
+    "requests",
+    "beautifulsoup4",
+    "lxml",
+    "spacy",
+    "rake-nltk",
+    "nltk",
+    "scikit-learn",
+    "networkx",
+    "pyvis",
+    "folium>=0.17.0",
+    "sqlalchemy",
+    "reportlab>=4.0.0",
+    "jinja2>=3.1.0",
+    "cryptography",
+    "bcrypt",
+    "python-dotenv>=1.0.0",
+    "geocoder",
+    "whois",
+    "python-whois>=0.9.0",
+    "dnspython>=2.6.0",
+    "phonenumbers",
+    "holehe>=1.18",
+    "ignorant>=1.2",
+    "vaderSentiment",
+    "textblob",
+    "Pillow>=10.0.0",
+    "opencv-python",
+    "pytesseract>=0.3.10",
+    "imagehash>=4.3.1",
+    "arabic-reshaper>=3.0.0",
+    "python-bidi==0.4.2",
+    "schedule",
+    "openpyxl",
+    "pysocks",
+    "stem",
+    "plyer",
+    "nest_asyncio",
+    "structlog>=23.1.0",
+    "PyYAML>=6.0.1",
+    "aiosqlite>=0.19.0",
+    "sentence-transformers>=3.0.1",
+    "faiss-cpu>=1.8.0",
+]
+
+[project.optional-dependencies]
+# Optional external OSINT tool integrations (mirrors requirements_osint.txt).
+# Each is wired via core/integrations/ and degrades gracefully when absent.
+osint = [
+    "maigret>=0.6.0",
+    "snscrape>=0.7.0",
+    "duckdb>=1.0",
+    "instaloader>=4.10",
+    "yt-dlp>=2024.0",
+    "waybackpy>=3.0",
+    "exifread>=3.0",
+    "socid-extractor>=0.0.28",
+    "dnstwist>=2025.0",
+    # Headless-browser username sweep for JS-SPA sites (opt-in: ONIX_BROWSER_SWEEP=1).
+    # After install run: python -m playwright install chromium
+    "playwright>=1.40",
+]
+# Developer / lint tooling.
+dev = [
+    "ruff>=0.5.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/okash/onix"
+Repository = "https://github.com/okash/onix"
+Issues = "https://github.com/okash/onix/issues"
+
+# Desktop launcher: `onix` starts the PyQt6 app (same as `python main.py`).
+[project.gui-scripts]
+onix = "main:main"
+
+[tool.setuptools]
+py-modules = ["main"]
+
+[tool.setuptools.packages.find]
+include = ["core*", "ui*"]

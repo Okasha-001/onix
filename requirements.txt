@@ -1,0 +1,88 @@
+# ============================================================================
+# ONIX — Core Requirements (كل اللي لازم يتثبت عشان الأداة تشتغل كاملة)
+# ----------------------------------------------------------------------------
+#   pip install -r requirements.txt
+#
+# Python 3.11+ (developed on 3.14, Windows). Everything here is free / OSS.
+# Heavy optional AI (transformers, whisper, faces, …) lives in
+# requirements_advanced.txt — the tool runs fully without it and tells you
+# honestly which models need it.
+#
+# External (non-pip) binaries used by specific features:
+#   * Tesseract OCR  → for pytesseract (Images page OCR)
+#   * Ollama         → optional local LLM for AI-analyst / RAG narrative
+# ============================================================================
+
+# --- Desktop GUI ------------------------------------------------------------
+PyQt6>=6.6.0
+PyQt6-WebEngine>=6.6.0          # Graph page "Intel" mode (vis-network embed)
+
+# --- HTTP / scraping core ---------------------------------------------------
+httpx[http2]>=0.27.0
+aiohttp>=3.9.0
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+
+# --- OSINT collection -------------------------------------------------------
+dnspython>=2.6.0                # MX / DNS auth / mail infrastructure
+phonenumbers>=8.13.0            # phone parsing + carrier/region
+holehe>=1.18                    # email → 100+ site account checks
+ignorant>=1.2                   # phone → account checks
+python-whois>=0.9.0
+whois>=1.20240129.2
+geocoder>=1.38.1
+waybackpy>=3.0.6                # Wayback Machine integration
+exifread>=3.0.0                 # image EXIF integration
+
+# --- NLP / ML base (real AI lives on these) ---------------------------------
+numpy>=1.26.0
+scikit-learn>=1.4.0             # trained models (URL-risk) + TF-IDF utilities
+sentence-transformers>=3.0.1    # MiniLM embeddings: semantic search / RAG / dedup
+spacy>=3.7.0                    # NER (+ run: python -m spacy download en_core_web_sm)
+nltk>=3.8.0
+rake-nltk>=1.0.6
+textblob>=0.18.0
+vaderSentiment>=3.3.2
+langdetect>=1.0.9
+rapidfuzz>=3.9.0                # fuzzy alias matching (entity resolution / KG)
+
+# --- Graph & geo ------------------------------------------------------------
+networkx>=3.3
+pyvis>=0.3.2                    # interactive graph HTML export
+folium>=0.17.0                  # map page
+
+# --- Data / storage ---------------------------------------------------------
+sqlalchemy>=2.0.0
+aiosqlite>=0.19.0
+openpyxl>=3.1.0
+PyYAML>=6.0.1
+tldextract>=5.1.0               # domain normalization
+ftfy>=6.2.0                     # text fixing in the normalizer
+
+# --- Reports & deliverables -------------------------------------------------
+jinja2>=3.1.0
+reportlab>=4.0.0
+fpdf2>=2.7.0                    # branded PDF dossier (report_builder.build_pdf)
+
+# --- Images -----------------------------------------------------------------
+Pillow>=10.0.0
+opencv-python>=4.9.0            # face_count + image forensics
+imagehash>=4.3.1                # perceptual hashing
+pytesseract>=0.3.10             # OCR (needs the Tesseract binary installed)
+arabic-reshaper>=3.0.0
+python-bidi==0.4.2
+
+# --- Security / OPSEC -------------------------------------------------------
+cryptography>=42.0.0
+bcrypt>=4.1.0
+pysocks>=1.7.1
+stem>=1.8.2                     # Tor circuit renewal (loaded lazily)
+psutil>=5.9.0
+
+# --- App plumbing -----------------------------------------------------------
+python-dotenv>=1.0.0
+schedule>=1.2.0
+plyer>=2.1.0
+nest_asyncio>=1.6.0
+structlog>=23.1.0

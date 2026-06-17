@@ -1,0 +1,5 @@
+# ONIX batch demo — one target per line. Lines starting with # are ignored.
+# Run with:  python -m core.cli batch username targets.txt
+torvalds
+gvanrossum
+dhh

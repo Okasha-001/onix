@@ -1,0 +1,55 @@
+[
+  {
+    "id": "email_001",
+    "type": "email",
+    "query": "test@example.com",
+    "expected_breaches": [
+      "Collection1"
+    ],
+    "ground_truth": {
+      "is_breached": true
+    }
+  },
+  {
+    "id": "username_001",
+    "type": "username",
+    "query": "elonmusk",
+    "expected_platforms": [
+      "twitter",
+      "instagram"
+    ],
+    "ground_truth": {
+      "platform_count": 3
+    }
+  },
+  {
+    "id": "domain_001",
+    "type": "domain",
+    "query": "tesla.com",
+    "expected_subdomains": [
+      "www",
+      "shop"
+    ],
+    "ground_truth": {
+      "subdomain_count": 50
+    }
+  },
+  {
+    "id": "ip_001",
+    "type": "ip",
+    "query": "8.8.8.8",
+    "expected_isp": "Google LLC",
+    "ground_truth": {
+      "is_malicious": false
+    }
+  },
+  {
+    "id": "phone_001",
+    "type": "phone",
+    "query": "+14155552671",
+    "expected_country": "US",
+    "ground_truth": {
+      "is_valid": true
+    }
+  }
+]

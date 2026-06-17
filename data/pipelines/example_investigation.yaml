@@ -1,0 +1,13 @@
+id: example_investigation
+name: Example Investigation (YAML)
+description: Declarative pipeline — import via Pipeline Composer
+steps:
+  - action: search_username
+    label: Username Platform Check
+    input: query
+  - action: search_email
+    label: Email Intelligence
+    input: query
+  - action: score_threat
+    label: Priority / Threat Score
+    input: previous

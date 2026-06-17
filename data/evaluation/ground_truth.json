@@ -1,0 +1,32 @@
+{
+  "ner_test_cases": [
+    {
+      "text": "John Smith lives in New York and works at Google",
+      "expected_entities": [
+        {"text": "John Smith", "label": "PER"},
+        {"text": "New York", "label": "LOC"},
+        {"text": "Google", "label": "ORG"}
+      ]
+    },
+    {
+      "text": "ahmed.hassan@gmail.com was found in a breach from 2022",
+      "expected_entities": [
+        {"text": "ahmed.hassan@gmail.com", "label": "EMAIL"}
+      ]
+    }
+  ],
+  "threat_classification_cases": [
+    {
+      "text": "exploit detected in system kernel — remote code execution possible",
+      "expected_label": "critical"
+    },
+    {
+      "text": "email found in Have I Been Pwned breach database",
+      "expected_label": "high"
+    },
+    {
+      "text": "public Twitter profile with 500 followers",
+      "expected_label": "info"
+    }
+  ]
+}

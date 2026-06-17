@@ -1,0 +1,16 @@
+{
+  "id": "full_social_collect",
+  "name": "Full Social Collection (wired)",
+  "description": "Discovery → platform collectors → dossier. Run manually from Pipeline Composer.",
+  "manual_only": true,
+  "steps": [
+    {"action": "discover_platform_search", "label": "Discover candidates", "input": "query"},
+    {"action": "collect_tiktok", "label": "Collect TikTok", "input": "query"},
+    {"action": "collect_facebook", "label": "Collect Facebook", "input": "query"},
+    {"action": "collect_instagram", "label": "Collect Instagram", "input": "query"},
+    {"action": "collect_github", "label": "Collect GitHub", "input": "query"},
+    {"action": "dataset_index_search", "label": "Search indexed datasets", "input": "query"},
+    {"action": "extract_locations", "label": "Extract places", "input": "previous"},
+    {"action": "build_dossier", "label": "Build dossier", "input": "query"}
+  ]
+}

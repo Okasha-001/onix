@@ -1,0 +1,46 @@
+name: Feature request
+description: Suggest a new source, model, or capability
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / motivation
+      description: What are you trying to do, and what's missing today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the feature, source, or model you'd like.
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type of request
+      options:
+        - New collection source
+        - New analysis model
+        - New pipeline / template
+        - UI / UX improvement
+        - Reporting / export
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: source-url
+    attributes:
+      label: Source / API (if applicable)
+      description: Link to the API or dataset. Reminder — ONIX is keyless only.
+      placeholder: https://...
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Project rules
+      options:
+        - label: This can be done with a free, keyless API or open dataset (no paid keys).
+          required: true
+        - label: It supports authorized, lawful investigation only.
+          required: true

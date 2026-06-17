@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Pyramids of Giza",
+    "aliases": ["giza pyramids", "اهرامات الجيزة", "الاهرامات"],
+    "country": "Egypt",
+    "lat": 29.9792,
+    "lon": 31.1342,
+    "description": "Major Egyptian landmark near Cairo."
+  },
+  {
+    "name": "Tahrir Square",
+    "aliases": ["ميدان التحرير", "tahrir"],
+    "country": "Egypt",
+    "lat": 30.0444,
+    "lon": 31.2357,
+    "description": "Central public square in Cairo."
+  },
+  {
+    "name": "Burj Khalifa",
+    "aliases": ["برج خليفة", "burj"],
+    "country": "United Arab Emirates",
+    "lat": 25.1972,
+    "lon": 55.2744,
+    "description": "Landmark skyscraper in Dubai."
+  },
+  {
+    "name": "Eiffel Tower",
+    "aliases": ["tour eiffel", "برج ايفل"],
+    "country": "France",
+    "lat": 48.8584,
+    "lon": 2.2945,
+    "description": "Paris landmark."
+  },
+  {
+    "name": "Times Square",
+    "aliases": ["تايمز سكوير"],
+    "country": "United States",
+    "lat": 40.758,
+    "lon": -73.9855,
+    "description": "Major commercial intersection in New York City."
+  }
+]

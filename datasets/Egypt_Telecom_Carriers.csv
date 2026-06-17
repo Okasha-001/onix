@@ -1,0 +1,29 @@
+prefix,carrier,type,country,mcc_mnc
+010,Vodafone Egypt,mobile,EG,602-02
+011,Etisalat Egypt (e&),mobile,EG,602-03
+012,Orange Egypt,mobile,EG,602-01
+015,WE (Telecom Egypt),mobile,EG,602-04
+02,Cairo Landline,landline,EG,
+03,Alexandria Landline,landline,EG,
+040,Tanta/Gharbia Landline,landline,EG,
+045,Damietta Landline,landline,EG,
+046,Port Said Landline,landline,EG,
+047,Kafr El Sheikh Landline,landline,EG,
+048,Mansoura/Dakahlia Landline,landline,EG,
+050,Zagazig/Sharkia Landline,landline,EG,
+055,Benha/Qalyubia Landline,landline,EG,
+057,Ismailia Landline,landline,EG,
+062,Suez Landline,landline,EG,
+064,Suez Canal Landline,landline,EG,
+065,Red Sea Landline,landline,EG,
+066,Hurghada Landline,landline,EG,
+069,Sharm El Sheikh/South Sinai,landline,EG,
+082,Assiut Landline,landline,EG,
+084,Fayoum Landline,landline,EG,
+086,Minya Landline,landline,EG,
+088,Aswan Landline,landline,EG,
+092,Sohag Landline,landline,EG,
+093,Qena Landline,landline,EG,
+095,Luxor Landline,landline,EG,
+096,Beni Suef Landline,landline,EG,
+097,Aswan/Nubia Landline,landline,EG,

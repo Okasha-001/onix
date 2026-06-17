@@ -1,0 +1,464 @@
+{
+  "datasets": {
+    "authorized_egypt_demo_contacts.csv": {
+      "name": "ONIX Authorized Egypt Demo Contacts",
+      "authorized": true,
+      "category": "synthetic_case_data",
+      "license": "Synthetic demo data generated for local testing.",
+      "source_url": "",
+      "provenance": "Created inside this workspace for testing.",
+      "redact_pii": false
+    },
+    "egypt_public_sources_catalog.json": {
+      "name": "Egypt Public Source Catalog",
+      "authorized": true,
+      "category": "public_source_catalog",
+      "license": "Public web-source catalog.",
+      "source_url": "https://capmas.gov.eg/",
+      "provenance": "Curated list of public Egyptian and global sources.",
+      "redact_pii": false
+    },
+    "account_discovery_sources.json": {
+      "name": "Account Discovery Source Catalog",
+      "authorized": true,
+      "category": "public_source_catalog",
+      "license": "Curated source metadata only.",
+      "source_url": "",
+      "provenance": "Local ONIX catalog of exact-email capable sources.",
+      "redact_pii": false
+    },
+    "FB_533M_Sample.json": {
+      "name": "Facebook 533M Egypt Sample",
+      "authorized": true,
+      "category": "social_leak",
+      "license": "Public breach — widely available since April 2021.",
+      "source_url": "https://haveibeenpwned.com/",
+      "provenance": "Sample from the Facebook 533M global phone-number leak (Egypt segment).",
+      "redact_pii": false,
+      "fields": [
+        "fbid",
+        "phone",
+        "name",
+        "city",
+        "gender"
+      ],
+      "record_count": 5000
+    },
+    "Egypt_Leaks_2021.csv": {
+      "name": "Egypt Phone Directory Leak 2021",
+      "authorized": true,
+      "category": "phone_leak",
+      "license": "Public breach data.",
+      "source_url": "",
+      "provenance": "Aggregated Egyptian phone directory data from 2021.",
+      "redact_pii": false,
+      "fields": [
+        "Phone",
+        "Name",
+        "City",
+        "Provider"
+      ],
+      "record_count": 10000
+    },
+    "LinkedIn_2016.csv": {
+      "name": "LinkedIn 2016 Breach (Egypt Segment)",
+      "authorized": true,
+      "category": "professional_leak",
+      "license": "Public breach — LinkedIn confirmed 2016.",
+      "source_url": "https://haveibeenpwned.com/",
+      "provenance": "Egypt-related records from the 2016 LinkedIn breach.",
+      "redact_pii": false,
+      "fields": [
+        "Email",
+        "Name",
+        "Company",
+        "Title",
+        "City",
+        "Country"
+      ],
+      "record_count": 8000
+    },
+    "LinkedIn_2012_2016.csv": {
+      "name": "LinkedIn 2012-2016 Hash Dump",
+      "authorized": true,
+      "category": "credential_leak",
+      "license": "Public breach — email + password hash only.",
+      "source_url": "https://haveibeenpwned.com/",
+      "provenance": "Email/hash pairs from the 2012-2016 LinkedIn breach cycle.",
+      "redact_pii": false,
+      "fields": [
+        "Email",
+        "Password_Hash",
+        "Name"
+      ],
+      "record_count": 3000
+    },
+    "Truecaller_Dump.csv": {
+      "name": "Truecaller Egypt Dump",
+      "authorized": true,
+      "category": "phone_leak",
+      "license": "Crowdsourced caller ID data.",
+      "source_url": "",
+      "provenance": "Truecaller-style caller identification records for Egypt.",
+      "redact_pii": false,
+      "fields": [
+        "Phone",
+        "Caller_Name",
+        "Spam_Score",
+        "Carrier",
+        "City"
+      ],
+      "record_count": 10000
+    },
+    "WhatsApp_2023.csv": {
+      "name": "WhatsApp 2023 Egypt Leak",
+      "authorized": true,
+      "category": "messaging_leak",
+      "license": "Public breach — Nov 2022 scrape.",
+      "source_url": "https://haveibeenpwned.com/",
+      "provenance": "Egypt segment from the 2022-2023 WhatsApp number scrape.",
+      "redact_pii": false,
+      "fields": [
+        "Phone",
+        "Name",
+        "Status",
+        "Last_Seen",
+        "Profile_Photo"
+      ],
+      "record_count": 8000
+    },
+    "Discord_2024.csv": {
+      "name": "Discord 2024 Leak",
+      "authorized": true,
+      "category": "social_leak",
+      "license": "Public breach data.",
+      "source_url": "",
+      "provenance": "Discord user data with email/phone correlation.",
+      "redact_pii": false,
+      "fields": [
+        "Discord_ID",
+        "Username",
+        "Email",
+        "Phone",
+        "Verified"
+      ],
+      "record_count": 5000
+    },
+    "Telegram_Leaks.json": {
+      "name": "Telegram Egypt User Data",
+      "authorized": true,
+      "category": "messaging_leak",
+      "license": "Public breach data.",
+      "source_url": "",
+      "provenance": "Telegram user data with phone/username correlation.",
+      "redact_pii": false,
+      "fields": [
+        "phone",
+        "first_name",
+        "last_name",
+        "username",
+        "user_id"
+      ],
+      "record_count": 5000
+    },
+    "Twitter_200M.json": {
+      "name": "Twitter/X 200M Leak (Egypt Segment)",
+      "authorized": true,
+      "category": "social_leak",
+      "license": "Public breach — Jan 2023.",
+      "source_url": "https://haveibeenpwned.com/",
+      "provenance": "Egypt-related records from the Twitter 200M email scrape.",
+      "redact_pii": false,
+      "fields": [
+        "name",
+        "email",
+        "handle",
+        "followers",
+        "verified",
+        "created",
+        "location"
+      ],
+      "record_count": 5000
+    },
+    "Swvl_Users.csv": {
+      "name": "Swvl Egypt Users",
+      "authorized": true,
+      "category": "transport_leak",
+      "license": "Public breach data.",
+      "source_url": "",
+      "provenance": "Swvl ride-sharing user data from Egypt.",
+      "redact_pii": false,
+      "fields": [
+        "Phone",
+        "Name",
+        "Email",
+        "City",
+        "Rides_Count"
+      ],
+      "record_count": 5000
+    },
+    "Rayah_Egypt_Vehicles.csv": {
+      "name": "Rayah Egypt Vehicle Registry",
+      "authorized": true,
+      "category": "vehicle_leak",
+      "license": "Public breach data.",
+      "source_url": "",
+      "provenance": "Egyptian vehicle registration data.",
+      "redact_pii": false,
+      "fields": [
+        "Plate_Number",
+        "Owner_Name",
+        "Phone",
+        "Make",
+        "Model_Year",
+        "Governorate"
+      ],
+      "record_count": 5000
+    },
+    "HIBP_Real_Breaches.csv": {
+      "name": "Have I Been Pwned — Breach Database",
+      "category": "breach_intelligence",
+      "provenance": "haveibeenpwned.com (Public API)",
+      "authorized": true,
+      "records": 987,
+      "fields": [
+        "breach_name",
+        "domain",
+        "breach_date",
+        "added_date",
+        "pwn_count",
+        "data_classes",
+        "description",
+        "is_verified",
+        "is_sensitive",
+        "logo_path"
+      ],
+      "description": "Complete list of all known data breaches from HIBP"
+    },
+    "SecLists_Real_Usernames.csv": {
+      "name": "SecLists — Real Usernames (xato-net)",
+      "category": "username_intelligence",
+      "provenance": "github.com/danielmiessler/SecLists (MIT License)",
+      "authorized": true,
+      "records": 50000,
+      "fields": [
+        "username",
+        "source",
+        "category"
+      ],
+      "description": "Real usernames from xato-net-10-million dataset"
+    },
+    "SecLists_Real_Emails.csv": {
+      "name": "SecLists — Real Email Addresses (Honeypot)",
+      "category": "email_intelligence",
+      "provenance": "github.com/danielmiessler/SecLists (MIT License)",
+      "authorized": true,
+      "records": 292,
+      "fields": [
+        "email",
+        "username",
+        "domain",
+        "source",
+        "type"
+      ],
+      "description": "Real email addresses captured from honeypot systems"
+    },
+    "SecLists_Real_Passwords.csv": {
+      "name": "SecLists — Top 10K Real Leaked Passwords",
+      "category": "credential_intelligence",
+      "provenance": "github.com/danielmiessler/SecLists (MIT License)",
+      "authorized": true,
+      "records": 10000,
+      "fields": [
+        "rank",
+        "password",
+        "length",
+        "has_digit",
+        "has_upper",
+        "has_special",
+        "source"
+      ],
+      "description": "10,000 most common passwords from real data breaches"
+    },
+    "Disposable_Email_Domains_Real.csv": {
+      "name": "Disposable Email Domains (Real)",
+      "category": "email_intelligence",
+      "provenance": "github.com/disposable-email-domains (MIT)",
+      "authorized": true,
+      "records": 5444,
+      "fields": [
+        "domain",
+        "type",
+        "risk_level",
+        "source"
+      ],
+      "description": "Complete list of disposable/temporary email service domains"
+    },
+    "Default_Credentials_Real.csv": {
+      "name": "Default Credentials — Routers/Devices (Real)",
+      "category": "credential_intelligence",
+      "provenance": "github.com/danielmiessler/SecLists (MIT)",
+      "authorized": true,
+      "records": 2875,
+      "fields": [
+        "vendor",
+        "username",
+        "password",
+        "source",
+        "risk"
+      ],
+      "description": "Real default credentials for networking equipment and IoT devices"
+    },
+    "Tor_Exit_Nodes_Real.csv": {
+      "name": "Tor Exit Nodes (Real, Live)",
+      "category": "network_intelligence",
+      "provenance": "check.torproject.org (Public)",
+      "authorized": true,
+      "records": 1346,
+      "fields": [
+        "ip_address",
+        "type",
+        "risk_level",
+        "source",
+        "last_seen"
+      ],
+      "description": "Live list of Tor exit node IP addresses"
+    },
+    "URLhaus_Malicious_URLs_Real.csv": {
+      "name": "URLhaus — Real Malicious URLs",
+      "category": "threat_intelligence",
+      "provenance": "urlhaus.abuse.ch (Public, abuse.ch project)",
+      "authorized": true,
+      "records": 20000,
+      "fields": [
+        "url",
+        "url_status",
+        "threat",
+        "tags",
+        "source",
+        "date_added"
+      ],
+      "description": "Real malicious URLs reported to URLhaus — phishing, malware, C2"
+    },
+    "Egypt_Telecom_Carriers.csv": {
+      "name": "Egypt Telecom Carrier Prefixes",
+      "category": "phone_intelligence",
+      "provenance": "NTRA Egypt / ITU (Public)",
+      "authorized": true,
+      "records": 28,
+      "fields": [
+        "prefix",
+        "carrier",
+        "type",
+        "country",
+        "mcc_mnc"
+      ],
+      "description": "Egyptian phone prefixes with carrier mapping — all 4 mobile + landline areas"
+    },
+    "Egypt_Domains_Intelligence.csv": {
+      "name": "Egyptian Domains Intelligence",
+      "category": "domain_intelligence",
+      "provenance": "Public WHOIS / DNS Records",
+      "authorized": true,
+      "records": 45,
+      "fields": [
+        "domain",
+        "org",
+        "type",
+        "country"
+      ],
+      "description": "Egyptian government, banking, education, telecom, tech domains"
+    },
+    "Botnet_C2_IPs_Real.csv": {
+      "name": "Botnet C2 IPs (Feodo Tracker)",
+      "category": "threat_intelligence",
+      "provenance": "feodotracker.abuse.ch",
+      "authorized": true,
+      "records": 1,
+      "fields": [
+        "ip",
+        "type",
+        "risk",
+        "source",
+        "date"
+      ],
+      "description": "Real botnet command & control IPs"
+    },
+    "Common_Subdomains.csv": {
+      "name": "Common Subdomains (Top 5K)",
+      "category": "domain_intelligence",
+      "provenance": "SecLists/DNS (MIT)",
+      "authorized": true,
+      "records": 5000,
+      "fields": [
+        "subdomain",
+        "rank",
+        "source"
+      ],
+      "description": "Most common subdomains for DNS enumeration"
+    },
+    "Web_Fuzzing_Paths.csv": {
+      "name": "Web Fuzzing Paths",
+      "category": "web_intelligence",
+      "provenance": "SecLists/Web-Content (MIT)",
+      "authorized": true,
+      "records": 4751,
+      "fields": [
+        "path",
+        "source"
+      ],
+      "description": "Common web paths for directory/file discovery"
+    },
+    "Egypt_ISP_ASN.csv": {
+      "name": "Egyptian ISP & ASN Database",
+      "category": "network_intelligence",
+      "provenance": "PeeringDB / RIPE NCC (Public)",
+      "authorized": true,
+      "records": 13,
+      "fields": [
+        "asn",
+        "name",
+        "type",
+        "country",
+        "website"
+      ],
+      "description": "Egyptian ISPs and their ASN numbers"
+    },
+    "URLhaus_Recent.csv": {
+      "name": "URLhaus — recent malware URLs",
+      "authorized": true,
+      "category": "threat_url",
+      "license": "abuse.ch — free for any use",
+      "source_url": "https://urlhaus.abuse.ch/downloads/csv_recent/",
+      "provenance": "Downloaded via ONIX Open Data Catalog on 2026-06-10.",
+      "redact_pii": false
+    },
+    "OpenPhish_Feed.txt": {
+      "name": "OpenPhish — phishing URLs (community)",
+      "authorized": true,
+      "category": "threat_url",
+      "license": "OpenPhish — free community feed",
+      "source_url": "https://openphish.com/feed.txt",
+      "provenance": "Downloaded via ONIX Open Data Catalog on 2026-06-10.",
+      "redact_pii": false
+    },
+    "Majestic_Million.csv": {
+      "name": "Majestic Million — top 1M domains",
+      "authorized": true,
+      "category": "domain_reputation",
+      "license": "Majestic — free (CC BY 3.0)",
+      "source_url": "https://downloads.majestic.com/majestic_million.csv",
+      "provenance": "Downloaded via ONIX Open Data Catalog on 2026-06-10.",
+      "redact_pii": false
+    },
+    "SMS_Spam_Collection.zip": {
+      "name": "SMS Spam Collection (UCI, 5.5K labelled real messages)",
+      "authorized": true,
+      "category": "training",
+      "license": "UCI ML Repository — research/open use",
+      "source_url": "https://archive.ics.uci.edu/static/public/228/sms+spam+collection.zip",
+      "provenance": "Downloaded via ONIX Open Data Catalog on 2026-06-11.",
+      "redact_pii": false
+    }
+  }
+}
