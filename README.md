@@ -189,4 +189,4 @@ commercial settings, provided you preserve attribution and the license notice.
 >
 > Because of this, the public version is **weaker in a few areas** than internal
 > builds. Everything that remains is **100% free, keyless, and uses only publicly
-> available data.**  
+> available data.**
